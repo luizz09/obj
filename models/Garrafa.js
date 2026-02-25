@@ -1,5 +1,5 @@
 class Garrafa{
-    constructor(tamanho, altura, raio, tampa, rotulo){
+    constructor(tamanho = `pequeno`, altura = 1, raio = 2, tampa = `laranja`, rotulo = `verde`){
         this.tamanho = tamanho // pequeno, médio, grande
         this.altura = altura // número real
         this.raio = raio // número real
